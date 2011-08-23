@@ -1,2 +1,2 @@
-Factor wiki: http://concatenative.org
-Factor web site: http://factorcode.org
+- Factor wiki: http://concatenative.org
+- Factor web site: http://factorcode.org
