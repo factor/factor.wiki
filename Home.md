@@ -1,3 +1,1 @@
-Welcome to the factor wiki!
-
-[[Design Ideas]]
+Welcome to the Factor wiki!
