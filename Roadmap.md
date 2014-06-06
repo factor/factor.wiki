@@ -5,3 +5,6 @@
 5. Better refactoring tools, like renaming vocabularies, words
 6. ARM compiler
 7. Threading somehow
+
+Minor things
+1. Enable GVN
